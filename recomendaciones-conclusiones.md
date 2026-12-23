@@ -2,7 +2,7 @@
 
 **Curso:** Redes (IC 7602), Verano 2026-2027
 **Institución:** Tecnológico de Costa Rica, Escuela de Ingeniería en Computación
-**Integrantes:** _(completar)_
+**Integrantes:** Chedrick Uzaga López - 2021144175
 
 Este documento recoge lo aprendido al construir imágenes con Docker, desplegarlas en Kubernetes con `kubectl` y automatizar el despliegue con Helm, siguiendo la sección 5 del enunciado. Las recomendaciones salen de problemas reales que encontramos durante la tarea.
 
