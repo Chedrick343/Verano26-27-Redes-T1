@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{.Values.name }}-api-deployment
+  namespace: {{.Values.namespace }}
+  labels:
+    app: {{.Values.name }}-api
+spec:
+  replicas: {{.Values.api.replicas }}
+  selector:
+    matchLabels:
+      app: {{.Values.name }}-api
+  template:
+    metadata:
+      namespace: {{.Values.namespace }}
+      labels:
+        app: {{.Values.name }}-api
+    spec:
+      containers:
+      - name: {{.Values.name }}-api
+        image: {{.Values.api.image }}
+        ports:
+        - containerPort: {{.Values.api.port }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{.Values.name }}-api-service
+  namespace: {{.Values.namespace }}
+spec:
+  type: NodePort
+  selector:
+    app: {{.Values.name }}-api
+  ports:
+  - name: {{.Values.name }}-api
+    protocol: TCP
+    port: {{.Values.api.port }}
+    targetPort: {{.Values.api.port }}

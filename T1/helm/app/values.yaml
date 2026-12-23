@@ -1,0 +1,11 @@
+name: turing
+namespace: default
+nginx:
+  replicas: 1
+capp:
+  replicas: 1
+  image: chedestudiante/capp:latest
+api:
+  replicas: 1
+  image: chedestudiante/api:latest
+  port: 8080

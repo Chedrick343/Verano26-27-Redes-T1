@@ -1,0 +1,7 @@
+name: nereo
+namespace: turing-ns1
+nginx:
+  replicas: 5
+api:
+  replicas: 7
+  port: 8080

@@ -1,0 +1,15 @@
+name: turing
+elastic:
+  enabled: true
+  version: 8.6.1
+  replicas: 1
+  name: default
+kibana:
+  enabled: true
+  version: 8.6.1
+  replicas: 1
+  name: default
+mariadb:
+  enabled: true
+rabbitmq:
+  enabled: true

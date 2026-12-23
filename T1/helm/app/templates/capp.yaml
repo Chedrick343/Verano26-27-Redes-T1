@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{.Values.name }}-capp-deployment
+  namespace: {{.Values.namespace }}
+  labels:
+    app: {{.Values.name }}-capp
+spec:
+  replicas: {{.Values.capp.replicas }}
+  selector:
+    matchLabels:
+      app: {{.Values.name }}-capp
+  template:
+    metadata:
+      namespace: {{.Values.namespace }}
+      labels:
+        app: {{.Values.name }}-capp
+    spec:
+      containers:
+      - name: {{.Values.name }}-capp
+        image: {{.Values.capp.image }}
