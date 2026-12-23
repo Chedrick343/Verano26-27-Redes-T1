@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod
+  namespace: ns3
+spec:
+  containers:
+  - image: ubuntu:latest
+    name: pod
+    command:
+    - "tail"
+    - "-f"
+    - "/dev/null"
